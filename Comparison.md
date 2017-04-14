@@ -5,7 +5,7 @@
 | Python 3.x Support | ✅ | ✅ |
 | Full API Implementation | ✅ | ✅ |
 | User Account Support | ❌ | ✅ |
-| Voice Transmit | ❌ (wip) | ✅ |
+| Voice Transmit | ✅ | ✅ |
 | Voice Receive | ❌ (wip) | ❌ |
 | Sharding | ✅ | ✅ |
 | Autosharding | ✅ | ❌ |
